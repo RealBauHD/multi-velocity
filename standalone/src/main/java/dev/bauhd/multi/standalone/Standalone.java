@@ -19,7 +19,7 @@ public final class Standalone {
     LogManager.shutdown(false);
   }
 
-  public static void main(String[] args) {
+  static void main() {
     final var standalone = new Standalone();
 
     Runtime.getRuntime().addShutdownHook(new Thread(standalone::shutdown, "Shutdown Thread"));
